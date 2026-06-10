@@ -9,7 +9,7 @@ public class SuccessfulFormTest extends BaseTest {
         driver.get("https://demoqa.com/text-box");
 
         driver.findElement(By.id("userName"))
-                .sendKeys("Denis");
+                .sendKeys("Deniss");
 
         driver.findElement(By.id("userEmail"))
                 .sendKeys("Denkot@mail.ru");
