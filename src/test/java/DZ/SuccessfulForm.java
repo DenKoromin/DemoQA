@@ -12,7 +12,7 @@ public class SuccessfulForm extends BaseTest {
                 .sendKeys("Denis");
 
         driver.findElement(By.id("userEmail"))
-                .sendKeys("DenKot@mail.ru");
+                .sendKeys("Denkot@mail.ru");
 
         driver.findElement(By.id("currentAddress"))
                 .sendKeys("London");
