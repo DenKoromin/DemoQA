@@ -9,7 +9,7 @@ import java.time.Duration;
 import org.openqa.selenium.WebElement;
 import org.junit.jupiter.api.Assertions;
 
-public class RegistrationForm extends BaseTest {
+public class RegistrationsFromTest extends BaseTest {
 
     @Test
     public void fillAllFieldsTest() {

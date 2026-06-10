@@ -2,7 +2,7 @@ package DZ;
 import org.junit.jupiter.api.Test;
 import org.openqa.selenium.By;
 import org.junit.jupiter.api.Assertions;
-public class SuccessfulForm extends BaseTest {
+public class SuccessfulFormTest extends BaseTest {
     @Test
     public void successfulTextBoxTest() {
 
